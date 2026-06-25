@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>צור קשר והגעה - גיליס פירסינג</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { --gold: #d4af37; --dark-gray: #1a1a1a; --light-bg: #faf9f6; --white: #ffffff; }
+        * { box-sizing: border-box; }
+        body { font-family: 'Assistant', sans-serif; margin: 0; padding: 0; background-color: var(--light-bg); color: var(--dark-gray); line-height: 1.6; }
+        .gold-text { color: #D4AF37; }
+        .container-custom { max-width: 1200px; margin: 0 auto; padding: 3rem 2rem; }
+        
+        .accessibility-btn { position: fixed; top: 120px; right: 20px; background: #0056b3; color: white; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; cursor: pointer; z-index: 999; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+
+        .header-section { text-align: center; margin-bottom: 3rem; }
+        .header-section h1 { font-size: 3rem; color: var(--dark-gray); margin-bottom: 0.5rem; margin-top: 1rem; }
+        .header-section p { font-size: 1.3rem; color: #555; }
+
+        .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2.5rem; margin-bottom: 4rem; }
+        .contact-card { background: var(--white); padding: 3rem 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); text-align: center; border-bottom: 5px solid var(--gold); }
+        .contact-card h3 { font-size: 1.8rem; color: var(--gold); margin-top: 0; margin-bottom: 1rem; }
+        .contact-card p { font-size: 1.2rem; margin-bottom: 1.5rem; color: #444; }
+        .contact-card .highlight { font-weight: 800; color: var(--dark-gray); font-size: 1.5rem; display: block; margin: 10px 0; }
+
+        .action-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 100%; padding: 16px; margin-bottom: 15px; border-radius: 50px; text-decoration: none; font-weight: 600; font-size: 1.2rem; transition: transform 0.3s ease, box-shadow 0.3s ease; color: var(--white); }
+        .action-btn:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+        .waze-btn { background: #33ccff; color: #000; }
+        .maps-btn { background: #ea4335; }
+        .wa-btn { background: #25D366; }
+        .phone-btn { background: var(--dark-gray); color: var(--gold); border: 2px solid var(--gold); }
+
+        .ig-feed-section { background: var(--dark-gray); padding: 5rem 0; text-align: center; color: var(--white); }
+        .ig-feed-section h2 { color: var(--gold); font-size: 2.5rem; margin-bottom: 0.5rem; margin-top: 0; }
+        .ig-feed-section p { margin-bottom: 3rem; font-size: 1.2rem; opacity: 0.9; }
+        .ig-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; padding: 0 2rem; max-width: 1200px; margin: 0 auto; }
+        .ig-item { position: relative; overflow: hidden; aspect-ratio: 1 / 1; border-radius: 8px; }
+        .ig-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; cursor: pointer; }
+        .ig-item:hover img { transform: scale(1.08); }
+        .follow-btn { display: inline-block; margin-top: 3rem; padding: 12px 35px; border: 2px solid var(--white); color: var(--white); text-decoration: none; border-radius: 50px; font-size: 1.2rem; font-weight: 600; transition: all 0.3s; }
+        .follow-btn:hover { background: var(--gold); border-color: var(--gold); color: var(--dark-gray); }
+
+        @media (max-width: 768px) {
+            .contact-grid { grid-template-columns: 1fr; }
+            .ig-grid { grid-template-columns: repeat(3, 1fr); gap: 5px; padding: 0 1rem; }
+            .action-btn { font-size: 1.1rem; padding: 14px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- תפריט ניווט אחיד -->
+    <nav class="bg-black text-white sticky top-0 z-[100] shadow-xl">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <a href="dafbite.html" class="text-2xl font-bold gold-text tracking-wider hover:scale-105 transition">גיליס פירסינג</a>
+            <div class="flex flex-wrap justify-center gap-4 md:gap-8 text-base md:text-lg font-bold">
+                <a href="dafbite.html" class="hover:text-[#D4AF37] transition duration-300">דף הבית</a>
+                <a href="dafgallery.html" class="hover:text-[#D4AF37] transition duration-300">הקולקציה</a>
+                <a href="itsuv.html" class="hover:text-[#D4AF37] transition duration-300">עיצוב ופירסינג</a>
+                <a href="dafkesher.html" class="text-[#D4AF37]">צור קשר והגעה</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="accessibility-btn" title="תפריט נגישות">♿</div>
+
+    <div class="container-custom">
+        <div class="header-section">
+            <h1>הגיע הזמן להתחדש</h1>
+            <p>אנחנו כאן לכל שאלה, התייעצות וקביעת תורים. מחכים לראותכם!</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-card">
+                <h3>📍 איך מגיעים?</h3>
+                <p>הסטודיו שלנו ממוקם במיקום סופר נגיש:</p>
+                <span class="highlight">קניון קריית אונו</span>
+                <p>קומת כניסה (ממש ליד סניף ארומה)</p>
+                
+                <a href="https://waze.com/ul?q=קניון+קרית+אונו" target="_blank" class="action-btn waze-btn">
+                    🚙 נווט אלינו עם Waze
+                </a>
+                <a href="https://maps.google.com/?q=קניון+קרית+אונו" target="_blank" class="action-btn maps-btn">
+                    🗺️ פתח ב-Google Maps
+                </a>
+            </div>
+
+            <div class="contact-card">
+                <h3>🕒 שעות פעילות</h3>
+                <p>ממליצים לתאם תור מראש כדי לחסוך זמן המתנה.</p>
+                <div style="text-align: right; display: inline-block; margin-bottom: 20px;">
+                    <p style="margin: 5px 0;"><strong>א' - ה':</strong> 09:30 - 21:30</p>
+                    <p style="margin: 5px 0;"><strong>יום ו':</strong> 09:00 - 15:00</p>
+                    <p style="margin: 5px 0;"><strong>שבת:</strong> סגור</p>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <h3>💬 דברו איתנו</h3>
+                <p>זמינים עבורכם לכל שאלה על עיצוב, חומרים ותורים.</p>
+                
+                <a href="https://wa.me/972500000000" target="_blank" class="action-btn wa-btn">
+                    📱 שלחו הודעת WhatsApp
+                </a>
+                <a href="tel:0500000000" class="action-btn phone-btn">
+                    📞 חייגו אלינו עכשיו
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <section class="ig-feed-section">
+        <h2>@Gillis_Piercing</h2>
+        <p>עקבו אחרינו באינסטגרם לעיצובים החדשים ביותר והצצה ליומיום בסטודיו</p>
+        
+        <div class="ig-grid">
+            <div class="ig-item"><img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=300&q=80" alt="אינסטגרם 1"></div>
+            <div class="ig-item"><img src="https://images.unsplash.com/photo-1599643478524-fb524b0a8f8e?w=300&q=80" alt="אינסטגרם 2"></div>
+            <div class="ig-item"><img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=300&q=80" alt="אינסטגרם 3"></div>
+            <div class="ig-item"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=300&q=80" alt="אינסטגרם 4"></div>
+            <div class="ig-item"><img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=300&q=80" alt="אינסטגרם 5"></div>
+            <div class="ig-item"><img src="https://images.unsplash.com/photo-1535632787350-4e68e0aca439?w=300&q=80" alt="אינסטגרם 6"></div>
+        </div>
+
+        <a href="https://instagram.com" target="_blank" class="follow-btn">לעמוד האינסטגרם שלנו</a>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>עיצוב אוזניים ופירסינג - גיליס</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { --gold: #d4af37; --dark-gray: #1a1a1a; --light-bg: #faf9f6; --white: #ffffff; }
+        * { box-sizing: border-box; }
+        body { font-family: 'Assistant', sans-serif; margin: 0; padding: 0; background-color: var(--light-bg); color: var(--dark-gray); line-height: 1.6; }
+        .gold-text { color: #D4AF37; }
+        .container-custom { max-width: 1200px; margin: 0 auto; padding: 4rem 2rem; }
+        
+        .header-section { text-align: center; margin-bottom: 4rem; }
+        .header-section h1 { font-size: 3rem; color: var(--dark-gray); margin-bottom: 1rem; }
+        .header-section p { font-size: 1.3rem; color: #555; max-width: 800px; margin: 0 auto; }
+
+        .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 4rem; }
+        .info-box { background: var(--dark-gray); color: var(--white); padding: 2.5rem; border-radius: 15px; text-align: center; border-bottom: 5px solid var(--gold); }
+        .info-box h3 { color: var(--gold); font-size: 1.8rem; margin-top: 0; }
+        .info-box p { font-size: 1.1rem; opacity: 0.9; }
+
+        .curation-section { text-align: center; margin-bottom: 4rem; }
+        .curation-section h2 { font-size: 2.5rem; margin-bottom: 2rem; }
+        .curation-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+        .curation-item img { width: 100%; height: 350px; object-fit: cover; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .curation-item p { margin-top: 10px; font-weight: 600; font-size: 1.2rem; }
+
+        .cta-container { text-align: center; padding: 3rem; background: var(--white); border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .cta-container h3 { font-size: 2rem; margin-top: 0; }
+        .main-btn { display: inline-block; background: var(--dark-gray); color: var(--gold); text-decoration: none; padding: 18px 40px; font-size: 1.4rem; font-weight: 600; border-radius: 50px; transition: all 0.3s ease; margin-top: 1rem; border: 2px solid var(--dark-gray); }
+        .main-btn:hover { background: transparent; color: var(--dark-gray); }
+    </style>
+</head>
+<body>
+
+    <!-- תפריט ניווט אחיד -->
+    <nav class="bg-black text-white sticky top-0 z-[100] shadow-xl">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <a href="dafbite.html" class="text-2xl font-bold gold-text tracking-wider hover:scale-105 transition">גיליס פירסינג</a>
+            <div class="flex flex-wrap justify-center gap-4 md:gap-8 text-base md:text-lg font-bold">
+                <a href="dafbite.html" class="hover:text-[#D4AF37] transition duration-300">דף הבית</a>
+                <a href="dafgallery.html" class="hover:text-[#D4AF37] transition duration-300">הקולקציה</a>
+                <a href="itsuv.html" class="text-[#D4AF37]">עיצוב ופירסינג</a>
+                <a href="dafkesher.html" class="hover:text-[#D4AF37] transition duration-300">צור קשר והגעה</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-custom">
+        <div class="header-section">
+            <h1>עיצוב אוזניים ופירסינג מקצועי</h1>
+            <p>פירסינג זה עניין של אמון. בסטודיו שלנו בקניון קרית אונו, אנחנו משלבים סטריליות רפואית בלתי מתפשרת עם עין אומנותית, כדי ליצור לך אוזן מושלמת ובריאה.</p>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-box">
+                <h3>אפס כאב, מקסימום עדינות</h3>
+                <p>תהליך הניקוב שלנו מתבצע בטכניקות המתקדמות ביותר בעולם. אנו משתמשים במחטים סטריליות חד-פעמיות לניקוב חלק, עדין ומדויק, שמפחית את הכאב למינימום ומזרז את ההחלמה.</p>
+            </div>
+            <div class="info-box">
+                <h3>רק חומרים היפואלרגניים</h3>
+                <p>בריאות העור שלך היא מעל הכל. כל העגילים הראשוניים שלנו עשויים מזהב 14K איכותי או מטיטניום רפואי, כדי למנוע אינפקציות, דחיות ואלרגיות.</p>
+            </div>
+            <div class="info-box">
+                <h3>Ear Styling - עיצוב אישי</h3>
+                <p>אנחנו לא רק מנקבים, אנחנו מעצבים. נתאים את מיקומי העגילים למבנה האנטומי הייחודי של האוזן שלך, תוך בניית קומפוזיציה אסתטית והרמונית (Ear Curation).</p>
+            </div>
+        </div>
+
+        <div class="curation-section">
+            <h2>Ear Curations - לפני ואחרי</h2>
+            <div class="curation-grid">
+                <div class="curation-item">
+                    <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=600&q=80" alt="עיצוב אוזן קלאסי">
+                    <p>עיצוב בשילוב הליקס וטראגוס</p>
+                </div>
+                <div class="curation-item">
+                    <img src="https://images.unsplash.com/photo-1535632787350-4e68e0aca439?w=600&q=80" alt="עיצוב אוזן זהב">
+                    <p>סט זהב 14K תואם</p>
+                </div>
+                <div class="curation-item">
+                    <img src="https://images.unsplash.com/photo-1620655490214-7221b64ff194?w=600&q=80" alt="לפני ואחרי פירסינג">
+                    <p>קונפוזיציית חישוקים ונקודות אור</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-container">
+            <h3>מוכנה לסטייל החדש שלך?</h3>
+            <p>הצוות שלנו מחכה לך בקניון קרית אונו (קומת כניסה, ליד ארומה).</p>
+            <a href="https://instagram.com" target="_blank" class="main-btn">רוצה לעצב את האוזן שלך? לחצ/י כאן לקביעת תור מהירה</a>
+        </div>
+    </div>
+
+</body>
+</html>
